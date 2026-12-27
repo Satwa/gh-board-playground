@@ -1,1 +1,1 @@
-export const recipes = ["toast", "soup"];
+export const recipes = ["soup", "toast"];

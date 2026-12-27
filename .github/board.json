@@ -1,0 +1,7 @@
+{
+  "preset": "light",
+  "decider": "Robin",
+  "merge": "decider",
+  "areas": ["kitchen", "garden"],
+  "humanPaths": { "AGENTS.md": "working agreement", "src/contract/**": "shared types" }
+}
